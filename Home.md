@@ -8,7 +8,7 @@ The goal is to transition from the procedural paradigm of C to the Object-Orient
 
 ## Modules Overview
 
-### [CPP Module 00: Introduction to OOP](./CPP-00)
+### [CPP Module 00: Introduction to OOP](https://github.com/gongabriela/CPPs/wiki/Module-00)
 **Transitioning from C to C++**
 * **Key Concepts:** Classes, Objects, Access Modifiers, `iostream` (std::cout/cin).
 * **Projects:** Megaphone (String manipulation), PhoneBook (My first Class).
